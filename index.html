@@ -264,11 +264,11 @@
     <div class="presets-label">프리셋</div>
     <div class="preset-list">
       <button id="presetSoksaBtn" class="preset-row">
-        <span class="preset-name">속사기</span>
+        <span class="preset-name">속사기(새벽)</span>
         <span class="preset-settings" id="presetSoksaSummary"></span>
       </button>
       <button id="presetLateBtn" class="preset-row">
-        <span class="preset-name">레테</span>
+        <span class="preset-name">레테(황혼)</span>
         <span class="preset-settings" id="presetLateSummary"></span>
       </button>
     </div>
@@ -299,8 +299,8 @@
   const presetButtons = [presetSoksaBtn, presetLateBtn];
 
   const PRESETS = {
-    soksa: { period: 40, continuous: true, alarmDuration: 3, volume: 40 },
-    late: { period: 60, continuous: true, alarmDuration: 3, volume: 40 },
+    soksa: { period: 40, continuous: true, alarmDuration: 3, volume: 70 },
+    late: { period: 40, continuous: true, alarmDuration: 3, volume: 70 },
   };
 
   function formatPresetSummary(preset) {
